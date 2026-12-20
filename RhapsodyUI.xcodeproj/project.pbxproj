@@ -6,14 +6,42 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		00A22B9730CA239200439E33 /* SwiftColorWheel in Frameworks */ = {isa = PBXBuildFile; productRef = 00A22B9630CA239200439E33 /* SwiftColorWheel */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
-		00A71EE52F767B760020F9E5 /* RhapsodyUI.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RhapsodyUI.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		00A71EE52F767B760020F9E5 /* RhapsodyUI for iOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "RhapsodyUI for iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		00A7F14930AC660D00BF8C33 /* RhapsodyUI for mac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "RhapsodyUI for mac.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		0034003030A9201D00FCAD47 /* Exceptions for "RhapsodyUI" folder in "RhapsodyUI for iOS" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 00A71EE42F767B760020F9E5 /* RhapsodyUI for iOS */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		00A71EE72F767B760020F9E5 /* RhapsodyUI */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0034003030A9201D00FCAD47 /* Exceptions for "RhapsodyUI" folder in "RhapsodyUI for iOS" target */,
+			);
 			path = RhapsodyUI;
+			sourceTree = "<group>";
+		};
+		00A7F14A30AC660E00BF8C33 /* RhapsodyUI for mac */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = "RhapsodyUI for mac";
+			sourceTree = "<group>";
+		};
+		00A7F15430AC667E00BF8C33 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -23,16 +51,34 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				00A22B9730CA239200439E33 /* SwiftColorWheel in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00A7F14630AC660D00BF8C33 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		00A22B9530CA239200439E33 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		00A71EDC2F767B750020F9E5 = {
 			isa = PBXGroup;
 			children = (
+				00A7F15430AC667E00BF8C33 /* Shared */,
 				00A71EE72F767B760020F9E5 /* RhapsodyUI */,
+				00A7F14A30AC660E00BF8C33 /* RhapsodyUI for mac */,
+				00A22B9530CA239200439E33 /* Frameworks */,
 				00A71EE62F767B760020F9E5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +86,8 @@
 		00A71EE62F767B760020F9E5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				00A71EE52F767B760020F9E5 /* RhapsodyUI.app */,
+				00A71EE52F767B760020F9E5 /* RhapsodyUI for iOS.app */,
+				00A7F14930AC660D00BF8C33 /* RhapsodyUI for mac.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +95,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		00A71EE42F767B760020F9E5 /* RhapsodyUI */ = {
+		00A71EE42F767B760020F9E5 /* RhapsodyUI for iOS */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 00A71EF22F767B770020F9E5 /* Build configuration list for PBXNativeTarget "RhapsodyUI" */;
+			buildConfigurationList = 00A71EF22F767B770020F9E5 /* Build configuration list for PBXNativeTarget "RhapsodyUI for iOS" */;
 			buildPhases = (
 				00A71EE12F767B760020F9E5 /* Sources */,
 				00A71EE22F767B760020F9E5 /* Frameworks */,
@@ -62,12 +109,37 @@
 			);
 			fileSystemSynchronizedGroups = (
 				00A71EE72F767B760020F9E5 /* RhapsodyUI */,
+				00A7F15430AC667E00BF8C33 /* Shared */,
 			);
-			name = RhapsodyUI;
+			name = "RhapsodyUI for iOS";
 			packageProductDependencies = (
+				00A22B9630CA239200439E33 /* SwiftColorWheel */,
 			);
 			productName = RhapsodyUI;
-			productReference = 00A71EE52F767B760020F9E5 /* RhapsodyUI.app */;
+			productReference = 00A71EE52F767B760020F9E5 /* RhapsodyUI for iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		00A7F14830AC660D00BF8C33 /* RhapsodyUI for mac */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 00A7F15130AC661000BF8C33 /* Build configuration list for PBXNativeTarget "RhapsodyUI for mac" */;
+			buildPhases = (
+				00A7F14530AC660D00BF8C33 /* Sources */,
+				00A7F14630AC660D00BF8C33 /* Frameworks */,
+				00A7F14730AC660D00BF8C33 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				00A7F14A30AC660E00BF8C33 /* RhapsodyUI for mac */,
+				00A7F15430AC667E00BF8C33 /* Shared */,
+			);
+			name = "RhapsodyUI for mac";
+			packageProductDependencies = (
+			);
+			productName = "RhapsodyUI for mac";
+			productReference = 00A7F14930AC660D00BF8C33 /* RhapsodyUI for mac.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -77,11 +149,14 @@
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 2630;
-				LastUpgradeCheck = 2630;
+				LastSwiftUpdateCheck = 2720;
+				LastUpgradeCheck = 2720;
 				TargetAttributes = {
 					00A71EE42F767B760020F9E5 = {
 						CreatedOnToolsVersion = 26.3;
+					};
+					00A7F14830AC660D00BF8C33 = {
+						CreatedOnToolsVersion = 27.2;
 					};
 				};
 			};
@@ -94,12 +169,16 @@
 			);
 			mainGroup = 00A71EDC2F767B750020F9E5;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				00A22B9430CA230200439E33 /* XCRemoteSwiftPackageReference "SwiftColorWheel" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 00A71EE62F767B760020F9E5 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				00A71EE42F767B760020F9E5 /* RhapsodyUI */,
+				00A71EE42F767B760020F9E5 /* RhapsodyUI for iOS */,
+				00A7F14830AC660D00BF8C33 /* RhapsodyUI for mac */,
 			);
 		};
 /* End PBXProject section */
@@ -112,10 +191,24 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		00A7F14730AC660D00BF8C33 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		00A71EE12F767B760020F9E5 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		00A7F14530AC660D00BF8C33 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -184,6 +277,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -241,6 +335,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -254,10 +349,13 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = CL6TDSD3GD;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RhapsodyUI/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -268,7 +366,10 @@
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = imagimaking.RhapsodyUI;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -288,8 +389,8 @@
 				DEVELOPMENT_TEAM = CL6TDSD3GD;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RhapsodyUI/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
-				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
@@ -301,12 +402,84 @@
 				PRODUCT_BUNDLE_IDENTIFIER = imagimaking.RhapsodyUI;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		00A7F15230AC661000BF8C33 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = CL6TDSD3GD;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "paihashday.RhapsodyUI-for-mac";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		00A7F15330AC661000BF8C33 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEAD_CODE_STRIPPING = YES;
+				DEVELOPMENT_TEAM = CL6TDSD3GD;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 27.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "paihashday.RhapsodyUI-for-mac";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
 			};
 			name = Release;
 		};
@@ -322,7 +495,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		00A71EF22F767B770020F9E5 /* Build configuration list for PBXNativeTarget "RhapsodyUI" */ = {
+		00A71EF22F767B770020F9E5 /* Build configuration list for PBXNativeTarget "RhapsodyUI for iOS" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				00A71EF32F767B770020F9E5 /* Debug */,
@@ -331,7 +504,35 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		00A7F15130AC661000BF8C33 /* Build configuration list for PBXNativeTarget "RhapsodyUI for mac" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				00A7F15230AC661000BF8C33 /* Debug */,
+				00A7F15330AC661000BF8C33 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		00A22B9430CA230200439E33 /* XCRemoteSwiftPackageReference "SwiftColorWheel" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/dmrschmidt/SwiftColorWheel.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		00A22B9630CA239200439E33 /* SwiftColorWheel */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 00A22B9430CA230200439E33 /* XCRemoteSwiftPackageReference "SwiftColorWheel" */;
+			productName = SwiftColorWheel;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 00A71EDD2F767B750020F9E5 /* Project object */;
 }

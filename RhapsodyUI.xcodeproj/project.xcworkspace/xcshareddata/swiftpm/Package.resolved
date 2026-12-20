@@ -1,0 +1,15 @@
+{
+  "originHash" : "ac863eb927fc0af6f240917014355b9f1d0b5f5512909b3f86d2a1e796d494ea",
+  "pins" : [
+    {
+      "identity" : "swiftcolorwheel",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/dmrschmidt/SwiftColorWheel.git",
+      "state" : {
+        "revision" : "b9536ca78c66be5621c80eb1ffc272c7546ea33d",
+        "version" : "2.0.0"
+      }
+    }
+  ],
+  "version" : 3
+}
